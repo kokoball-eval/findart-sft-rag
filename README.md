@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/02_findart-sft-rag_16x9.jpg" alt="findart-sft-rag" width="100%" />
+</p>
+
 # FinDart QA
 
 KANT LLM 1기 4차 프로젝트 3팀의 기업 공시 질의응답 프로젝트입니다. [FinDartBench](https://huggingface.co/datasets/davidkim205/FinDartBench)를 사용하며, 팀 기본 모델은 [4차 프로젝트 발제문서](https://app.notion.com/p/teamsparta/4-Fine-tuning-4252dc3ef51480dca55ce271fbc903d8)에서 지정한 [Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B)입니다.
